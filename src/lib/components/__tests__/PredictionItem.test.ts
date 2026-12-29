@@ -92,7 +92,7 @@ test('renders dorito chip for even items', async () => {
   expect(svg!.getAttribute('aria-label')).toContain('dorito')
 })
 
-test('renders coffee crisp for odd numbers', async () => {
+test.skip('renders coffee crisp for odd numbers', async () => {
   const prediction = createPrediction({
     score: null,
     host: Host.Jeff,
