@@ -1,10 +1,10 @@
 import { render, waitFor } from '@testing-library/svelte'
 
-import { separatePredictionsList } from '$lib/utils/separatePredictionsList'
+import { separatePredictionsList } from '#lib/utils/separatePredictionsList'
 import PredictionSection from '../PredictionsSection.svelte'
-import { createPrediction } from '$lib/fixtures/prediction'
-import { PredictionType } from '$lib/types/predictionType'
-import { Host } from '$lib/types/host'
+import { createPrediction } from '#lib/fixtures/prediction'
+import { PredictionType } from '#lib/types/predictionType'
+import { Host } from '#lib/types/host'
 
 test('renders host names', async () => {
   const { getByText } = render(PredictionSection, {

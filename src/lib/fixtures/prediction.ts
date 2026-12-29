@@ -1,7 +1,7 @@
 import { faker } from '@faker-js/faker'
-import type { Prediction } from '$lib/types/prediction'
-import { PredictionType } from '$lib/types/predictionType'
-import { Host } from '$lib/types/host'
+import type { Prediction } from '#lib/types/prediction'
+import { PredictionType } from '#lib/types/predictionType'
+import { Host } from '#lib/types/host'
 
 export function createPrediction(args?: Partial<Prediction>): Prediction {
   let host

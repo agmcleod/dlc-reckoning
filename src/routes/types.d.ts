@@ -1,4 +1,4 @@
-import type { Prediction } from '$lib/types/prediction'
+import type { Prediction } from '#lib/types/prediction'
 
 export interface PredictionData {
   mostRecentYear: number

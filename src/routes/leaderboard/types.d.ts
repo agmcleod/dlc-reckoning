@@ -1,4 +1,4 @@
-import { Host } from '$lib/types/host'
+import { Host } from '#lib/types/host'
 
 export interface ScoreTypeValues {
   correct: number

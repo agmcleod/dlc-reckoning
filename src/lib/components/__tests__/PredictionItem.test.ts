@@ -1,10 +1,10 @@
 import { render, waitFor, within, fireEvent } from '@testing-library/svelte'
 
 import PredictionItem from '../PredictionItem.svelte'
-import { createPrediction } from '$lib/fixtures/prediction'
-import { Score } from '$lib/types/score'
-import { Host } from '$lib/types/host'
-import { PredictionType } from '$lib/types/predictionType'
+import { createPrediction } from '#lib/fixtures/prediction'
+import { Score } from '#lib/types/score'
+import { Host } from '#lib/types/host'
+import { PredictionType } from '#lib/types/predictionType'
 
 test('renders unscored prediction', async () => {
   const prediction = createPrediction({ score: null })

@@ -1,7 +1,7 @@
-import { Host } from '$lib/types/host.js'
-import type { Prediction } from '$lib/types/prediction.js'
-import { PredictionType } from '$lib/types/predictionType.js'
-import { Score } from '$lib/types/score.js'
+import { Host } from '#lib/types/host.js'
+import type { Prediction } from '#lib/types/prediction.js'
+import { PredictionType } from '#lib/types/predictionType.js'
+import { Score } from '#lib/types/score.js'
 import type { StatisticsData, StatisticsHostData, ScoreTypeValues } from './types.js'
 
 interface HostCorrectCount {
@@ -56,7 +56,11 @@ function createInitialStatisticsHostData(): StatisticsHostData {
   }
 }
 
-export async function load({ parent }): Promise<{ leaderboard: StatisticsData }> {
+export async function load({
+  parent
+}: {
+  parent: () => Promise<{ data: { [year: string]: Prediction[] } }>
+}): Promise<{ leaderboard: StatisticsData }> {
   const predictionsData = await parent()
 
   const returnData: StatisticsData = {

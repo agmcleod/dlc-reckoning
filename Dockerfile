@@ -1,11 +1,11 @@
-FROM node:24.8-alpine
+FROM node:24.24-alpine
 
 WORKDIR /app
 
-COPY . /app
+COPY package.json package-lock.json ./
 
-RUN npm install
+RUN npm ci
 
-RUN ls -l
+COPY . .
 
 CMD ["npm", "run", "dev"]

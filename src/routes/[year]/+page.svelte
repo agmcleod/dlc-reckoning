@@ -1,13 +1,13 @@
 <script lang="ts">
-  import PredictionsSection from '$lib/components/PredictionsSection.svelte'
+  import PredictionsSection from '#lib/components/PredictionsSection.svelte'
   import type { SingleYearPredictionData } from './types'
   import {
     separatePredictionsList,
     createInitialSeparatedList
-  } from '$lib/utils/separatePredictionsList'
-  import type { SeparatedPredictionList } from '$lib/utils/separatePredictionsList'
+  } from '#lib/utils/separatePredictionsList'
+  import type { SeparatedPredictionList } from '#lib/utils/separatePredictionsList'
 
-  const { data } = $props<{ data: SingleYearPredictionData }>()
+  let { data }: { data: SingleYearPredictionData } = $props()
 
   const predictionsSet: SeparatedPredictionList = $derived(
     separatePredictionsList(data.predictions || [])

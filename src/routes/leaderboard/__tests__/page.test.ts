@@ -1,7 +1,7 @@
 import { render, waitFor, within } from '@testing-library/svelte'
 import Page from '../+page.svelte'
 import type { StatisticsData, StatisticsHostData } from '../types'
-import { Host } from '$lib/types/host'
+import { Host } from '#lib/types/host'
 
 function emptyHostData(): StatisticsHostData {
   return {

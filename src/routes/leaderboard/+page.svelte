@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { Host } from '$lib/types/host'
-  import Profile from '$lib/components/Profile.svelte'
+  import { Host } from '#lib/types/host'
+  import Profile from '#lib/components/Profile.svelte'
   import type { StatisticsData, StatisticsHostData } from './types'
   import { setupChart, LINE_COLOUR_MAP } from './chart'
 
-  const { data } = $props<{ data: { leaderboard: StatisticsData } }>()
+  let { data }: { data: { leaderboard: StatisticsData } } = $props()
 
   function asPercent(value: number): string {
     return `${Math.round(value * 1000) / 10}%`

@@ -3,7 +3,7 @@ import { render, waitFor, within } from '@testing-library/svelte'
 import PredictionDetails from '../PredictionDetails.svelte'
 import { createPrediction } from '../../fixtures/prediction'
 import { PredictionType } from '../../types/predictionType'
-import { Host } from '$lib/types/host'
+import { Host } from '#lib/types/host'
 
 test('renders bold & cool ranch items', async () => {
   const boldPredictions = [

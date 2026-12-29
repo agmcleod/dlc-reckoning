@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { Host } from '$lib/types/host'
-  import christianImage from '$lib/assets/christian.jpg'
-  import jeffImage from '$lib/assets/jeff.jpg'
-  import lanaImage from '$lib/assets/lana.jpg'
+  import { Host } from '#lib/types/host'
+  import christianImage from '#lib/assets/christian.jpg'
+  import jeffImage from '#lib/assets/jeff.jpg'
+  import lanaImage from '#lib/assets/lana.jpg'
 
   export let host: keyof typeof Host
 

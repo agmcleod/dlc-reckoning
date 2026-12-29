@@ -1,6 +1,6 @@
 <script lang="ts">
-  import type { Host } from '$lib/types/host'
-  import type { Prediction } from '$lib/types/prediction'
+  import type { Host } from '#lib/types/host'
+  import type { Prediction } from '#lib/types/prediction'
   import PredictionItem from './PredictionItem.svelte'
 
   export let boldPredictions: Prediction[] = []

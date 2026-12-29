@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { PredictionData } from './types'
-  import logo from '$lib/assets/cover_small.jpg'
+  import logo from '#lib/assets/cover_small.jpg'
 
   export let data: PredictionData
 
