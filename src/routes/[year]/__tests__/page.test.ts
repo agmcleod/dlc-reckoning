@@ -1,9 +1,9 @@
 import { render, waitFor } from '@testing-library/svelte'
 
 import Page from '../+page.svelte'
-import { createPrediction } from '$lib/fixtures/prediction'
-import { PredictionType } from '$lib/types/predictionType'
-import { Host } from '$lib/types/host'
+import { createPrediction } from '#lib/fixtures/prediction'
+import { PredictionType } from '#lib/types/predictionType'
+import { Host } from '#lib/types/host'
 
 test('renders current year', async () => {
   const { getByText } = render(Page, { data: { year: 2022, predictions: [] } })

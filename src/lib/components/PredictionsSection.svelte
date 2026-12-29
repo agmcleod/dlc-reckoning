@@ -1,9 +1,9 @@
 <script lang="ts">
-  import type { Host } from '$lib/types/host'
-  import Profile from '$lib/components/Profile.svelte'
-  import PredictionDetails from '$lib/components/PredictionDetails.svelte'
-  import type { SeparatedPredictionList } from '$lib/utils/separatePredictionsList'
-  import { PredictionType } from '$lib/types/predictionType'
+  import type { Host } from '#lib/types/host'
+  import Profile from '#lib/components/Profile.svelte'
+  import PredictionDetails from '#lib/components/PredictionDetails.svelte'
+  import type { SeparatedPredictionList } from '#lib/utils/separatePredictionsList'
+  import { PredictionType } from '#lib/types/predictionType'
 
   export let separatePredictionsList: SeparatedPredictionList
 

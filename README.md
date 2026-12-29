@@ -16,5 +16,13 @@ cargo run -- '../DLC The Reckoning - Predictions.csv' ../src/lib/assets/data.jso
 Once you've created a project you can start everything via docker:
 
 ```bash
-docker-compose up
+docker compose up --build
+```
+
+If dependencies have changed since the last run, recreate the anonymous
+`node_modules` volume:
+
+```bash
+docker compose down -v
+docker compose up --build
 ```

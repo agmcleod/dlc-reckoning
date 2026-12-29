@@ -1,9 +1,9 @@
-import { Host } from '$lib/types/host'
-import { PredictionType } from '$lib/types/predictionType'
-import { Score } from '$lib/types/score'
+import { Host } from '#lib/types/host'
+import { PredictionType } from '#lib/types/predictionType'
+import { Score } from '#lib/types/score'
 import { load } from '../+layout'
 
-vi.mock('$lib/assets/data.json', () => {
+vi.mock('#lib/assets/data.json', () => {
   return {
     default: [
       {

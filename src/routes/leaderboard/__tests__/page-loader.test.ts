@@ -1,9 +1,9 @@
 import { load } from '../+page'
-import { createPrediction } from '$lib/fixtures/prediction'
+import { createPrediction } from '#lib/fixtures/prediction'
 import type { PredictionData } from '../../types'
-import { Host } from '$lib/types/host'
-import { PredictionType } from '$lib/types/predictionType'
-import { Score } from '$lib/types/score'
+import { Host } from '#lib/types/host'
+import { PredictionType } from '#lib/types/predictionType'
+import { Score } from '#lib/types/score'
 
 test('sets correct sum data for the hosts', async () => {
   const parentData: PredictionData = {
@@ -173,7 +173,9 @@ test('sets correct sum data for the hosts', async () => {
       ]
     }
   }
-  const data = await load({ parent: () => Promise.resolve(parentData) })
+  const data = await load({
+    parent: () => Promise.resolve(parentData)
+  } as Parameters<typeof load>[0])
 
   expect(data.leaderboard).toEqual({
     [Host.Jeff]: {
@@ -278,7 +280,9 @@ test('handles null scores', async () => {
     }
   }
 
-  const data = await load({ parent: () => Promise.resolve(parentData) })
+  const data = await load({
+    parent: () => Promise.resolve(parentData)
+  } as Parameters<typeof load>[0])
 
   expect(data.leaderboard).toEqual({
     [Host.Jeff]: {

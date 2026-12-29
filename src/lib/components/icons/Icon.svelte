@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { IconDetails, IconData } from '$lib/types/iconDetails'
+  import type { IconDetails, IconData } from '#lib/types/iconDetails'
   export let fill = ''
   export let ariaLabel = ''
   export let includeShadow = false

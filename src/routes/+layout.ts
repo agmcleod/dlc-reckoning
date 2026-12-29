@@ -1,9 +1,9 @@
-import predictionsData from '$lib/assets/data.json'
+import predictionsData from '#lib/assets/data.json'
 import type { PredictionData } from './types'
-import { Host } from '$lib/types/host'
-import { Score } from '$lib/types/score'
-import { PredictionType } from '$lib/types/predictionType'
-import type { Prediction } from '$lib/types/prediction'
+import { Host } from '#lib/types/host'
+import { Score } from '#lib/types/score'
+import { PredictionType } from '#lib/types/predictionType'
+import type { Prediction } from '#lib/types/prediction'
 
 export const prerender = process.env.NODE_ENV === 'production'
 

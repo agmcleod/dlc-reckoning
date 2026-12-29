@@ -1,7 +1,7 @@
 import { separatePredictionsList } from '../separatePredictionsList'
-import { createPrediction } from '$lib/fixtures/prediction'
-import { Host } from '$lib/types/host'
-import { PredictionType } from '$lib/types/predictionType'
+import { createPrediction } from '#lib/fixtures/prediction'
+import { Host } from '#lib/types/host'
+import { PredictionType } from '#lib/types/predictionType'
 
 test('splits the list properly', () => {
   const predictions = [

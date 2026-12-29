@@ -1,14 +1,16 @@
 <script lang="ts">
-  import type { Prediction } from '$lib/types/prediction'
-  import type { IconDetails } from '$lib/types/iconDetails'
-  import { Score } from '$lib/types/score'
+  import type { Prediction } from '#lib/types/prediction'
+  import type { IconDetails } from '#lib/types/iconDetails'
+  import type { Host } from '#lib/types/host'
+  import { Score } from '#lib/types/score'
   import Icon from './icons/Icon.svelte'
-  import CoffeeCrisp from './icons/CoffeeCrisp.svelte'
+  // import CoffeeCrisp from './icons/CoffeeCrisp.svelte'
   import CoolRanchChip from './icons/CoolRanchChip.svelte'
-  import { PredictionType } from '$lib/types/predictionType'
+  import { PredictionType } from '#lib/types/predictionType'
 
   export let prediction: Prediction
   export let index: number
+  export let host: keyof typeof Host
 
   let isCoolRanch = false
   $: isCoolRanch = prediction.prediction_type === PredictionType.CoolRanch
@@ -61,11 +63,11 @@
   <div class="icon-wrapper" data-testid="icon-wrapper">
     {#if isCoolRanch}
       <div class="coolranch-icon-wrapper" data-testid="coolranch-icon-wrapper">
-        {#if index % 2 !== 0}
+        <!-- {#if index % 2 !== 0}
           <CoffeeCrisp />
-        {:else}
+        {:else} -->
           <CoolRanchChip />
-        {/if}
+        <!-- {/if} -->
       </div>
     {/if}
     {#if iconName}
